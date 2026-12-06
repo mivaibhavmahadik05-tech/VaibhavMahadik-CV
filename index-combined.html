@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ===== SEO ===== -->
+  <title>Vaibhav Mahadik – Senior Process Associate | Healthcare Operations</title>
+  <meta name="description" content="Online CV of Vaibhav Mahadik, Senior Process Associate in Healthcare Operations at GeBBS Healthcare Solutions. 5+ years in medical billing, claims processing, payment posting and CPT/ICD-10 validation. MBA in HR Management.">
+  <meta name="author" content="Vaibhav Mahadik">
+  <meta name="robots" content="index, follow">
+
+  <!-- Social sharing preview -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Vaibhav Mahadik – Professional Online CV">
+  <meta property="og:description" content="Senior Process Associate, Healthcare Operations.">
+
+  <!-- Fonts (falls back to system fonts if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600&family=Source+Serif+4:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+/* =========================================================
+   Vaibhav Mahadik – Professional Online CV
+   Palette: Navy, White, Light Grey
+   ========================================================= */
+
+/* ---------- Design tokens ---------- */
+:root {
+  --navy-900: #0b1f3a;   /* hero, footer, headings */
+  --navy-700: #16325c;   /* hover, accents */
+  --navy-100: #dfe6f1;   /* soft navy tint for borders on dark */
+  --white:    #ffffff;
+  --grey-100: #f3f5f8;   /* alternate section background */
+  --grey-300: #d9dee6;   /* borders */
+  --text:     #1f2937;   /* body text */
+  --text-soft:#5b6575;   /* secondary text */
+
+  --font-body:    "Libre Franklin", "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-heading: "Source Serif 4", Georgia, "Times New Roman", serif;
+
+  --radius: 6px;
+  --header-h: 64px;
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;          /* smooth scrolling for nav links */
+  scroll-padding-top: var(--header-h); /* keeps headings clear of sticky nav */
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  color: var(--navy-900);
+  line-height: 1.2;
+  margin: 0 0 .75rem;
+}
+h2 { font-size: clamp(1.7rem, 3vw, 2.2rem); margin-bottom: 1.75rem; }
+h3 { font-size: 1.25rem; }
+
+p { margin: 0 0 1rem; }
+a { color: var(--navy-700); }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+
+.container { width: min(1080px, 100% - 3rem); margin-inline: auto; }
+.narrow    { width: min(760px, 100% - 3rem); }
+.muted     { color: var(--text-soft); margin: 0; }
+
+/* Visible keyboard focus */
+a:focus-visible { outline: 3px solid #7aa2e3; outline-offset: 3px; }
+
+/* ---------- Navigation ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--navy-900);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  min-height: var(--header-h);
+}
+.brand {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 1.15rem;
+  color: var(--white);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.nav-links {
+  display: flex;
+  gap: 1.4rem;
+  overflow-x: auto;                 /* mobile: links scroll sideways, no JS needed */
+  scrollbar-width: none;
+}
+.nav-links::-webkit-scrollbar { display: none; }
+.nav-links a {
+  color: var(--navy-100);
+  text-decoration: none;
+  font-size: .95rem;
+  font-weight: 500;
+  white-space: nowrap;
+  padding: .35rem 0;
+  border-bottom: 2px solid transparent;
+  transition: color .2s, border-color .2s;
+}
+.nav-links a:hover { color: var(--white); border-color: var(--white); }
+
+/* ---------- Hero ---------- */
+.hero {
+  background: var(--navy-900);
+  color: var(--white);
+  padding: clamp(4rem, 12vw, 8rem) 0;
+}
+.hero-inner { max-width: 820px; margin-inline: 0; margin-left: max(1.5rem, calc((100% - 1080px) / 2)); }
+.hero-role { color: var(--navy-100); font-weight: 500; margin-bottom: 1rem; }
+.hero h1 {
+  color: var(--white);
+  font-size: clamp(2.8rem, 8vw, 5.2rem);
+  font-weight: 700;
+  letter-spacing: -.01em;
+  margin-bottom: 1.25rem;
+}
+.hero-intro { font-size: 1.2rem; color: var(--navy-100); max-width: 60ch; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: .9rem; margin-top: 2rem; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: .8rem 1.6rem;
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  border: 2px solid transparent;
+  transition: background .2s, color .2s, border-color .2s, transform .2s;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn-light { background: var(--white); color: var(--navy-900); }
+.btn-light:hover { background: var(--grey-100); }
+.btn-outline { border-color: var(--white); color: var(--white); }
+.btn-outline:hover { background: var(--white); color: var(--navy-900); }
+
+/* ---------- Sections ---------- */
+.section { padding: clamp(3.5rem, 8vw, 5.5rem) 0; }
+.section-grey { background: var(--grey-100); }
+
+/* ---------- Timeline (work experience) ---------- */
+.timeline { border-left: 3px solid var(--navy-900); padding-left: 1.75rem; }
+.timeline-item { position: relative; }
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.75rem - 8px);
+  top: .45rem;
+  width: 13px; height: 13px;
+  background: var(--white);
+  border: 3px solid var(--navy-900);
+  border-radius: 50%;
+}
+.job-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; align-items: baseline; }
+.job-date { color: var(--text-soft); margin: 0; font-size: .95rem; }
+.job-company { font-weight: 600; color: var(--navy-700); margin-bottom: 1rem; }
+
+/* ---------- Lists ---------- */
+.check-list li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: .6rem;
+}
+.check-list li::before {
+  content: "";
+  position: absolute;
+  left: 0; top: .7em;
+  width: 8px; height: 8px;
+  background: var(--navy-900);
+  border-radius: 2px;
+}
+
+.chips { display: flex; flex-wrap: wrap; gap: .75rem; }
+.chips li {
+  background: var(--white);
+  border: 1px solid var(--grey-300);
+  border-radius: 999px;
+  padding: .5rem 1.15rem;
+  font-weight: 500;
+  color: var(--navy-900);
+  transition: background .2s, color .2s, border-color .2s;
+}
+.chips li:hover { background: var(--navy-900); color: var(--white); border-color: var(--navy-900); }
+
+/* ---------- Cards & grids ---------- */
+.grid { display: grid; gap: 1.25rem; }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--grey-300);
+  border-top: 4px solid var(--navy-900);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  transition: transform .2s, box-shadow .2s;
+}
+.card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(11,31,58,.1); }
+.card h3 { margin-bottom: .35rem; }
+
+.typing { margin-top: 2rem; }
+.stat-value {
+  font-family: var(--font-heading);
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--navy-900);
+  margin-bottom: .1rem;
+}
+
+/* ---------- Contact ---------- */
+.contact { background: var(--navy-900); color: var(--navy-100); }
+.contact h2 { color: var(--white); }
+.contact-details { margin: 1.5rem 0 0; display: grid; gap: 1rem; }
+.contact-details dt { font-size: .9rem; color: var(--navy-100); opacity: .8; }
+.contact-details dd { margin: 0; font-size: 1.2rem; }
+.contact-details a { color: var(--white); text-decoration-color: rgba(255,255,255,.4); text-underline-offset: 4px; }
+.contact-details a:hover { text-decoration-color: var(--white); }
+.contact a:focus-visible { outline-color: #a9c4f2; }
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background: #07152a;
+  color: var(--navy-100);
+  text-align: center;
+  padding: 1.25rem 0;
+  font-size: .9rem;
+}
+.site-footer p { margin: 0; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .grid-3 { grid-template-columns: 1fr; }
+}
+@media (max-width: 700px) {
+  .nav { flex-direction: column; align-items: flex-start; gap: 0; padding-top: .6rem; }
+  .nav-links { width: 100%; padding-bottom: .5rem; }
+  :root { --header-h: 96px; }
+  .grid-2 { grid-template-columns: 1fr; }
+  .hero-inner { margin-left: auto; }
+  .hero-actions .btn { flex: 1 1 100%; text-align: center; }
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">Vaibhav Mahadik</a>
+      <ul class="nav-links">
+        <li><a href="#summary">Summary</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#training">Training</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#languages">Languages</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== 1. HERO ===== -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <p class="hero-role">Senior Process Associate &middot; Healthcare Operations</p>
+        <h1>Vaibhav Mahadik</h1>
+        <p class="hero-intro">
+          Goal-oriented professional with 5+ years of experience in healthcare operations,
+          specializing in medical billing, claims processing, payment posting and CPT/ICD-10
+          code validation. MBA in Human Resource Management with digital marketing training.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="#contact">Contact Me</a>
+          <!-- Place your original PDF in the same folder with exactly this file name -->
+          <a class="btn btn-outline" href="Vaibhav-Mahadik-Resume.pdf" download>Download Resume</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2. PROFESSIONAL SUMMARY ===== -->
+    <section id="summary" class="section">
+      <div class="container narrow">
+        <h2>Professional Summary</h2>
+        <p>
+          Versatile and goal-oriented professional with 5+ years of experience in healthcare operations,
+          specializing in medical billing, claims processing, payment posting, and CPT/ICD-10 code
+          validation. Holds an MBA in Human Resource Management and has completed training in Digital
+          Marketing, including Facebook Ads, Google Ads, and Meta Ads.
+        </p>
+        <p>
+          Possesses strong communication, interpersonal, analytical, and problem-solving skills, with
+          the ability to adapt to diverse business functions. Recognized with the GeBBS Achievers Award –
+          Team Champ (2025) for outstanding team contribution. Eager to leverage healthcare operations
+          experience, HR knowledge, and digital marketing skills to contribute to organizational success.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== 3. WORK EXPERIENCE ===== -->
+    <section id="experience" class="section section-grey">
+      <div class="container">
+        <h2>Work Experience</h2>
+
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="job-head">
+              <h3>Senior Process Associate</h3>
+              <p class="job-date">Since April 2021</p>
+            </div>
+            <p class="job-company">GeBBS Healthcare Solutions Pvt Ltd</p>
+            <ul class="check-list">
+              <li>Processed and reviewed medical billing claims, ensuring accurate CPT code application and compliance with insurance guidelines and billing regulations.</li>
+              <li>Managed payment posting activities, accurately recording payments, adjustments, and reconciliations to maintain up-to-date patient account records.</li>
+              <li>Reviewed and validated medical codes, including CPT and ICD-10, to ensure accurate claim processing and support timely reimbursement from insurance providers.</li>
+              <li>Investigated claim discrepancies and billing errors, coordinating necessary corrections to minimize claim rejections and support timely claim resolution.</li>
+              <li>Maintained accurate billing documentation and patient account records while following established billing procedures and insurance requirements.</li>
+              <li>Received the <strong>GeBBS Achievers Award – Team Champ (2025)</strong> in recognition of outstanding team contribution and performance.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== 4. EDUCATION ===== -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2>Education</h2>
+        <div class="grid grid-2">
+          <article class="card">
+            <h3>MBA in Human Resource Management</h3>
+            <p class="muted">HP College, YC University</p>
+            <p class="muted">June 2022</p>
+          </article>
+          <article class="card">
+            <h3>Bachelor of Arts</h3>
+            <p class="muted">YC University</p>
+            <p class="muted">July 2019</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. PROFESSIONAL SKILLS ===== -->
+    <section id="skills" class="section section-grey">
+      <div class="container">
+        <h2>Professional Skills</h2>
+        <ul class="chips">
+          <li>Digital Marketing</li>
+          <li>Performance Marketing</li>
+          <li>Microsoft Office Application</li>
+          <li>E-mail</li>
+          <li>Strong Interpersonal &amp; Communication Skills</li>
+        </ul>
+
+        <div class="grid grid-2 typing">
+          <div class="card stat">
+            <p class="stat-value">30 WPM</p>
+            <p class="muted">Marathi typing</p>
+          </div>
+          <div class="card stat">
+            <p class="stat-value">40 WPM</p>
+            <p class="muted">English typing</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. DIGITAL MARKETING TRAINING ===== -->
+    <section id="training" class="section">
+      <div class="container">
+        <h2>Digital Marketing Training</h2>
+        <div class="grid grid-3">
+          <article class="card"><h3>Facebook Ads</h3></article>
+          <article class="card"><h3>Google Ads</h3></article>
+          <article class="card"><h3>Meta Ads</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 7. ACHIEVEMENTS ===== -->
+    <section id="achievements" class="section section-grey">
+      <div class="container narrow">
+        <h2>Achievements</h2>
+        <ul class="check-list">
+          <li><strong>GeBBS Achievers Award – Team Champ (2025)</strong></li>
+          <li>Participated in Social Awareness Programme organized by college.</li>
+          <li>Won several prizes in playing cricket school eve competitions.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 8. LANGUAGES ===== -->
+    <section id="languages" class="section">
+      <div class="container">
+        <h2>Languages</h2>
+        <ul class="chips">
+          <li>Marathi</li>
+          <li>Hindi</li>
+          <li>English</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 9. CONTACT ===== -->
+    <section id="contact" class="section contact">
+      <div class="container narrow">
+        <h2>Contact</h2>
+        <p>Open to conversations with recruiters and hiring teams.</p>
+
+        <dl class="contact-details">
+          <div>
+            <dt>Email</dt>
+            <dd><a href="mailto:00vaibhavmahadik@gmail.com">00vaibhavmahadik@gmail.com</a></dd>
+          </div>
+          <div>
+            <dt>Phone</dt>
+            <dd><a href="tel:+918369636471">+91 83696 36471</a></dd>
+          </div>
+        </dl>
+
+        <div class="hero-actions">
+          <a class="btn btn-light" href="mailto:00vaibhavmahadik@gmail.com">Send Email</a>
+          <a class="btn btn-outline" href="tel:+918369636471">Call Now</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Vaibhav Mahadik. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
